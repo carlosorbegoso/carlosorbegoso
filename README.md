@@ -62,8 +62,7 @@ Currently at [Tata Consultancy Services](https://www.tcs.com).
 ## 📊 GitHub Stats
 
 <div align="center">
-<img height="140" src="https://github-readme-stats.vercel.app/api?username=carlosorbegoso&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
-<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosorbegoso&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top Languages" />
+<img src="https://streak-stats.demolab.com/?user=carlosorbegoso&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ---
