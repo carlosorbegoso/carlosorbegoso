@@ -1,4 +1,12 @@
 <div align="center">
+<img
+width="40%"
+src="https://github.com/carlosorbegoso/carlosorbegoso/assets/50343977/e218ae15-2a07-41ad-b2ee-a0a8f374c3f9"
+alt="Carlos Orbegoso"
+/>
+</div>
+
+<div align="center">
 
 # Hi 👋, I'm Carlos Orbegoso
 
