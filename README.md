@@ -1,6 +1,6 @@
 <div align="center">
 <img
-width="40%"
+width="180"
 src="https://github.com/carlosorbegoso/carlosorbegoso/assets/50343977/e218ae15-2a07-41ad-b2ee-a0a8f374c3f9"
 alt="Carlos Orbegoso"
 />
@@ -18,6 +18,10 @@ Currently at [Tata Consultancy Services](https://www.tcs.com).
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-orbergoso-loayza)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Carlos__Tech)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/carlosorbegoso)
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=4695EB&center=true&vCenter=true&width=480&lines=Backend+Developer+%F0%9F%9A%80;Java+%7C+Quarkus+%7C+Spring;Microservices+%26+Cloud-Native;Observability+%26+API+Gateways" alt="Typing SVG" />
+</p>
 
 </div>
 
@@ -52,6 +56,15 @@ Currently at [Tata Consultancy Services](https://www.tcs.com).
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+<img height="140" src="https://github-readme-stats.vercel.app/api?username=carlosorbegoso&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosorbegoso&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top Languages" />
+</div>
 
 ---
 
